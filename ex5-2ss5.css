@@ -1,0 +1,13 @@
+div{
+    color:rgb(118, 142, 229);
+    background-color: rgb(239, 237, 236);
+    width: 100px;
+    height: 100px;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+}
+div:hover{
+    background-color: rgb(84, 84, 150);
+    color: #e28989;
+}
